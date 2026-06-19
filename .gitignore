@@ -1,0 +1,18 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Tooling / preview
+.claude/
+node_modules/
+*.log
+
+# Misc
+.cache/

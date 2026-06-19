@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OfficeHQ — Run Your Office in One Place</title>
+  <meta name="description" content="A private, local-first office manager: team directory, attendance, leave requests, task assignments, and announcements — all in your browser, no signup, nothing uploaded." />
+  <meta name="theme-color" content="#0c1018" />
+  <meta property="og:title" content="OfficeHQ — Run Your Office in One Place" />
+  <meta property="og:description" content="Team directory, attendance, leave, tasks & announcements. Local-first, free, no signup." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://aashishbharti04.github.io/officehq/" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏢</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">🏢</span> Office<span class="brand-accent">HQ</span></div>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-item active" data-route="dashboard"><span class="ni-ic">📊</span> Dashboard</button>
+        <button class="nav-item" data-route="team"><span class="ni-ic">👥</span> Team</button>
+        <button class="nav-item" data-route="attendance"><span class="ni-ic">🕗</span> Attendance</button>
+        <button class="nav-item" data-route="leave"><span class="ni-ic">🌴</span> Leave</button>
+        <button class="nav-item" data-route="tasks"><span class="ni-ic">✅</span> Tasks</button>
+        <button class="nav-item" data-route="announcements"><span class="ni-ic">📣</span> Announcements</button>
+        <button class="nav-item" data-route="settings"><span class="ni-ic">⚙️</span> Settings</button>
+      </nav>
+      <div class="sidebar-foot">
+        <span class="priv">🔒 Private · on-device only</span>
+        <a class="ghost-link" href="https://github.com/aashishbharti04/officehq" target="_blank" rel="noopener">★ Star on GitHub</a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="btn-menu" aria-label="Menu">☰</button>
+        <div class="topbar-title" id="topbar-title">Dashboard</div>
+        <button class="btn btn-primary" id="btn-add">+ Add</button>
+        <button class="icon-btn" id="btn-theme" aria-label="Toggle theme">🌙</button>
+      </header>
+      <main class="view" id="view" tabindex="-1"></main>
+      <footer class="footer" id="footer"></footer>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head"><h2 id="modal-title">Title</h2><button class="icon-btn" id="modal-close" aria-label="Close">✕</button></div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+  <div class="toast-host" id="toast-host" aria-live="polite"></div>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
